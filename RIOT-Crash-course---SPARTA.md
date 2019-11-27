@@ -20,5 +20,6 @@ For help join our [user mailing list](https://lists.riot-os.org/mailman/listinfo
 
 ### Links
 
-- RIOT doc: [http://riot-os.org/api/index.html](http://riot-os.org/api/index.html)
-- RIOT course: [https://github.com/RIOT-OS/riot-course](https://github.com/RIOT-OS/riot-course)
+- RIOT doc: http://riot-os.org/api/index.html
+- RIOT course: https://github.com/RIOT-OS/riot-course
+- RIOT wiki: https://github.com/RIOT-OS/RIOT/wiki
