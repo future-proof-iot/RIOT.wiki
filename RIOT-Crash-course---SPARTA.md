@@ -21,5 +21,6 @@ For help join our [user mailing list](https://lists.riot-os.org/mailman/listinfo
 ### Links
 
 - RIOT doc: http://riot-os.org/api/index.html
+- RIOT paper (IEEE IoT Journal): check out this [PDF](http://ilab-pub.imp.fu-berlin.de/papers/bghkl-rosos-18-prepub.pdf)
 - RIOT course: https://github.com/RIOT-OS/riot-course
 - RIOT wiki: https://github.com/RIOT-OS/RIOT/wiki
