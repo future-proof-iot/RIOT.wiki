@@ -12,6 +12,10 @@ require that every participant:
 
 The crash-course slides can be found at https://riot-os.github.io/riot-course/slides/riot-crash-course/#1
 
+### Iotlab Accounts
+
+... to be added on 04.12.2019...
+
 ### Further
 
 After this crash-course you will have completed a variant of [Introduction](https://riot-os.github.io/riot-course/slides/01-introduction)
@@ -27,7 +31,3 @@ For help join our [user mailing list](https://lists.riot-os.org/mailman/listinfo
 - RIOT paper (IEEE IoT Journal): check out this [PDF](http://ilab-pub.imp.fu-berlin.de/papers/bghkl-rosos-18-prepub.pdf)
 - RIOT course: https://github.com/RIOT-OS/riot-course
 - RIOT wiki: https://github.com/RIOT-OS/RIOT/wiki
-
-### Iotlab Accounts
-
-... to be added on 04.12.2019...
