@@ -10,7 +10,7 @@ require that every participant:
 
 ### Further
 
-To get a general overview on RIOT you might want to try this [course](https://github.com/RIOT-OS/riot-course).
+To get a general overview on RIOT you might want to try this [course](https://github.com/RIOT-OS/riot-course) for which you can use the same VM.
 
 For help join our [user mailing list](https://lists.riot-os.org/mailman/listinfo/users) and to keep up-to date with RIOT development you might want to join our [developer mailing list](https://lists.riot-os.org/mailman/listinfo/devel).
 
