@@ -5,7 +5,7 @@ During the tutorial, so that everyone is up and running fast, we will work atop 
 1. have a computer pre-installed with VirtualBox (>=5.2, with [extension pack](https://www.virtualbox.org/wiki/Downloads)) or VMWare Player;
 2. download the [VM](http://demo-fit.saclay.inria.fr/vms/RIOT-VM.ova);
 3. import the VM in VirtualBox/VMWare (For example, in VirtualBox, `File > Import Appliance`, then select the .ova file and click next)
-4. run the VM, make sure it works!
+4. run the VM, make sure it works! (e.g. you might need to enable virtualization technologies in your BIOS).
 
 
 ### Useful Links
