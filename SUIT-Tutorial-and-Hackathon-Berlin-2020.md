@@ -1,4 +1,4 @@
-## Setup for the SUIT tutorial @ [Securing the IoT Hackathon 2020](https://siot-hackathon.github.io/agenda)
+## Setup for the SUIT tutorial @ [Securing IoT Hackathon 2020](https://siot-hackathon.github.io/agenda)
 
 During the tutorial, so that everyone is up and running fast, we will work atop a VM preloaded with RIOT and all the required toolchains etc. In preparation, _before_ the tutorial, each participant should thus:
 
